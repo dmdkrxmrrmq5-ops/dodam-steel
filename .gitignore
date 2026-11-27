@@ -18,3 +18,10 @@ KakaoTalk_*.jpg
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# Claude 작업 수칙 (내부용, 공개 금지)
+CLAUDE.md
+CLAUDE.local.md
+
+# 백업
+*.bundle
