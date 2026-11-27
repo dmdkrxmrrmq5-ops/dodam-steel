@@ -224,7 +224,10 @@
   .band::before{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;background:radial-gradient(circle,rgba(232,84,30,.35),transparent 70%)}
   .band h3{font-size:clamp(24px,3vw,34px);font-weight:800;letter-spacing:-.02em;position:relative}
   .band p{color:rgba(255,255,255,.7);margin-top:10px;position:relative}
-  .band .actions{display:flex;gap:12px;position:relative;flex-wrap:wrap}
+  .band .actions{display:flex;gap:12px;position:relative;flex-wrap:wrap;align-items:flex-start}
+  .act-mail{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .act-mail .mail-addr{color:rgba(255,255,255,.85);font-size:15px;font-weight:600;letter-spacing:.01em}
+  .act-mail .mail-addr:hover{color:#fff;text-decoration:underline}
 
   /* ---------- Contact ---------- */
   .contact{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
@@ -316,6 +319,7 @@
     .hstat:nth-child(1),.hstat:nth-child(2){border-bottom:1px solid rgba(255,255,255,.12)}
     .hstat:nth-child(3){border-left:0}
     .band{padding:38px 26px}
+    .act-mail{align-items:flex-start}
     .greet-badge{left:auto;right:16px;bottom:-20px}
   }
   @media(max-width:420px){
@@ -695,7 +699,7 @@
       </div>
       <div class="actions">
         <a href="tel:0414140121" class="btn btn-primary">📞 041.414.0121</a>
-        <a href="mailto:dodamst21@naver.com" class="btn btn-ghost">이메일 문의</a>
+        <div class="act-mail"><a href="mailto:dodamst21@naver.com" class="btn btn-ghost">이메일 문의</a><a href="mailto:dodamst21@naver.com" class="mail-addr">dodamst21@naver.com</a></div>
       </div>
     </div>
   </div>
