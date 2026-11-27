@@ -166,8 +166,8 @@
 
   /* yearly sales */
   .sales{margin-top:110px}
-  .sales-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 0 26px}
-  .sales-stats .estat b{font-size:42px}
+  .sales-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:0 0 26px}
+  .sales-stats .estat b{font-size:40px}
   .sales-stats .estat small{display:block;margin-top:4px;color:var(--gray);font-size:13px;font-weight:500}
   .sales-chart{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px 24px 66px}
   .sales-plot{position:relative;height:300px;display:flex;align-items:flex-end;gap:2%;border-bottom:1.5px solid #c9ccd3}
@@ -291,22 +291,23 @@
     .estat b{font-size:34px}
     .clients{grid-template-columns:1fr}
     .sales{margin-top:72px}
-    .sales-stats{gap:8px}
-    .sales-stats .estat{padding:20px 4px}
-    .sales-stats .estat b{font-size:22px;white-space:nowrap;gap:3px}
-    .sales-stats .estat b i{font-size:12px}
-    .sales-stats .estat small{font-size:11.5px}
-    .sales-stats .estat p{font-size:13px}
+    .sales-stats{gap:10px;grid-template-columns:1fr 1fr}
+    .sales-stats .estat{padding:20px 6px}
+    .sales-stats .estat b{font-size:28px;white-space:nowrap;gap:3px}
+    .sales-stats .estat b i{font-size:14px}
+    .sales-stats .estat small{font-size:12px}
+    .sales-stats .estat p{font-size:14px}
     .sales-chart{padding:26px 12px 18px 44px}
     .sales-plot{height:230px}
     .sales-grid span{font-size:11px;right:calc(100% + 6px)}
     .sales-val{font-size:11.5px;margin-bottom:5px}
     .sales-x div{font-size:12.5px}
     .sales-x div span{font-size:10.5px}
-    .sales-table{min-width:0;font-size:13px}
-    .sales-table th,.sales-table td{padding:12px 5px;white-space:nowrap;letter-spacing:-.02em}
-    .sales-table thead th{font-size:12px}
-    .sales-table thead th:first-child,.sales-table tbody th,.sales-table tfoot th{padding-left:12px}
+    .sales-table{min-width:0;font-size:12.5px}
+    .sales-table th,.sales-table td{padding:12px 4px;white-space:nowrap;letter-spacing:-.03em}
+    .sales-table thead th{font-size:12px;white-space:normal;word-break:keep-all;line-height:1.35}
+    .sales-table thead th:first-child,.sales-table tbody th,.sales-table tfoot th{padding-left:10px}
+    .sales-table td:last-child,.sales-table th:last-child{padding-right:10px}
     .sales-table th small{display:block;font-size:10.5px}
     .logo{width:132px;height:34px}
     .why{grid-template-columns:1fr}
@@ -319,7 +320,7 @@
   }
   @media(max-width:420px){
     .areas{grid-template-columns:1fr}
-    .sales-table th:nth-child(3),.sales-table td:nth-child(3){display:none}
+    .sales-table th:nth-child(4),.sales-table td:nth-child(4){display:none}
     .sales-x .asof{display:block;white-space:nowrap}
     .sales-x .asof::before{content:none}
   }
@@ -405,6 +406,7 @@
       <div class="estat"><b>2,081<i>억 원</i></b><p>누적 매출</p><small>2021 ~ 2026.11</small></div>
       <div class="estat"><b>470<i>억 원</i></b><p>2026년 매출</p><small>역대 최고 · 11월 6일 기준</small></div>
       <div class="estat"><b>220<i>곳</i></b><p>누적 매출 거래처</p><small>2021 ~ 2026.11</small></div>
+      <div class="estat"><b>825<i>곳</i></b><p>누적 매입 거래처</p><small>2021 ~ 2026.11</small></div>
     </div>
     <div class="sales-chart reveal" role="img" aria-label="연도별 매출액(억 원): 2021년 131.8, 2022년 405.6, 2023년 387.0, 2024년 400.4, 2025년 286.4, 2026년 469.9(11월 6일 기준)">
       <div class="sales-plot">
@@ -431,19 +433,19 @@
     </div>
     <div class="equip-table-wrap sales-table-wrap reveal">
       <table class="equip-table sales-table">
-        <thead><tr><th>연도</th><th>매출 거래처</th><th>매출액 (억 원)</th><th>매출액 (원)</th></tr></thead>
+        <thead><tr><th>연도</th><th>매출 거래처</th><th>매입 거래처</th><th>매출액 (억 원)</th><th>매출액 (원)</th></tr></thead>
         <tbody>
-          <tr><th>2021년</th><td>47곳</td><td>131.8</td><td>13,183,310,230</td></tr>
-          <tr><th>2022년</th><td>69곳</td><td>405.6</td><td>40,560,434,512</td></tr>
-          <tr><th>2023년</th><td>82곳</td><td>387.0</td><td>38,696,794,010</td></tr>
-          <tr><th>2024년</th><td>93곳</td><td>400.4</td><td>40,044,945,807</td></tr>
-          <tr><th>2025년</th><td>89곳</td><td>286.4</td><td>28,639,769,803</td></tr>
-          <tr class="now"><th>2026년 <small>(11.6 기준)</small></th><td>75곳</td><td>469.9</td><td>46,989,010,434</td></tr>
+          <tr><th>2021년</th><td>47곳</td><td>99곳</td><td>131.8</td><td>13,183,310,230</td></tr>
+          <tr><th>2022년</th><td>69곳</td><td>158곳</td><td>405.6</td><td>40,560,434,512</td></tr>
+          <tr><th>2023년</th><td>82곳</td><td>239곳</td><td>387.0</td><td>38,696,794,010</td></tr>
+          <tr><th>2024년</th><td>93곳</td><td>320곳</td><td>400.4</td><td>40,044,945,807</td></tr>
+          <tr><th>2025년</th><td>89곳</td><td>256곳</td><td>286.4</td><td>28,639,769,803</td></tr>
+          <tr class="now"><th>2026년 <small>(11.6 기준)</small></th><td>75곳</td><td>326곳</td><td>469.9</td><td>46,989,010,434</td></tr>
         </tbody>
-        <tfoot><tr><th>누적 합계</th><td>220곳</td><td>2,081.1</td><td>208,114,264,796</td></tr></tfoot>
+        <tfoot><tr><th>누적 합계</th><td>220곳</td><td>825곳</td><td>2,081.1</td><td>208,114,264,796</td></tr></tfoot>
       </table>
     </div>
-    <p class="equip-cap reveal" style="margin-top:16px">※ 전자세금계산서 매출 공급가액 기준 (부가세 제외) · 누적 거래처 220곳은 중복 없이 센 거래처 수</p>
+    <p class="equip-cap reveal" style="margin-top:16px">※ 전자세금계산서 매출 공급가액 기준 (부가세 제외) · 누적 거래처 수(220곳·825곳)는 중복 없이 센 수</p>
   </div>
 </section>
 
