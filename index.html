@@ -190,6 +190,13 @@
   .sales-x div{flex:1;text-align:center;font-weight:800;color:var(--ink);font-size:15px}
   .sales-x div span{display:block;font-weight:500;color:var(--gray);font-size:12.5px;margin-top:2px}
   .sales-x div.now{color:var(--orange)}
+  .sales-x .asof{font-style:normal}
+  .sales-x .asof::before{content:" · "}
+  .sales-table-wrap{max-width:860px;margin-top:26px}
+  .sales-table{font-variant-numeric:tabular-nums;font-size:16.5px}
+  .sales-table th small{font-size:12.5px;font-weight:600;color:var(--gray)}
+  .sales-table tbody tr.now{background:rgba(232,84,30,.05)}
+  .sales-table tbody tr.now th,.sales-table tbody tr.now td{color:var(--orange)}
 
   /* ---------- Clients / steel mills ---------- */
   .clients{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
@@ -296,6 +303,11 @@
     .sales-val{font-size:11.5px;margin-bottom:5px}
     .sales-x div{font-size:12.5px}
     .sales-x div span{font-size:10.5px}
+    .sales-table{min-width:0;font-size:13px}
+    .sales-table th,.sales-table td{padding:12px 5px;white-space:nowrap;letter-spacing:-.02em}
+    .sales-table thead th{font-size:12px}
+    .sales-table thead th:first-child,.sales-table tbody th,.sales-table tfoot th{padding-left:12px}
+    .sales-table th small{display:block;font-size:10.5px}
     .logo{width:132px;height:34px}
     .why{grid-template-columns:1fr}
     .contact{grid-template-columns:1fr;gap:34px}
@@ -307,6 +319,9 @@
   }
   @media(max-width:420px){
     .areas{grid-template-columns:1fr}
+    .sales-table th:nth-child(3),.sales-table td:nth-child(3){display:none}
+    .sales-x .asof{display:block;white-space:nowrap}
+    .sales-x .asof::before{content:none}
   }
 </style>
 
@@ -411,10 +426,24 @@
         <div>2023<span>82곳</span></div>
         <div>2024<span>93곳</span></div>
         <div>2025<span>89곳</span></div>
-        <div class="now">2026<span>75곳 · 11.6 기준</span></div>
+        <div class="now">2026<span>75곳<em class="asof">11.6 기준</em></span></div>
       </div>
     </div>
-    <p class="equip-cap reveal" style="margin-top:16px">※ 전자세금계산서 매출 공급가액 기준 (단위: 억 원, 부가세 제외) · 연도 아래 숫자는 해당 연도 매출 거래처 수</p>
+    <div class="equip-table-wrap sales-table-wrap reveal">
+      <table class="equip-table sales-table">
+        <thead><tr><th>연도</th><th>매출 거래처</th><th>매출액 (억 원)</th><th>매출액 (원)</th></tr></thead>
+        <tbody>
+          <tr><th>2021년</th><td>47곳</td><td>131.8</td><td>13,183,310,230</td></tr>
+          <tr><th>2022년</th><td>69곳</td><td>405.6</td><td>40,560,434,512</td></tr>
+          <tr><th>2023년</th><td>82곳</td><td>387.0</td><td>38,696,794,010</td></tr>
+          <tr><th>2024년</th><td>93곳</td><td>400.4</td><td>40,044,945,807</td></tr>
+          <tr><th>2025년</th><td>89곳</td><td>286.4</td><td>28,639,769,803</td></tr>
+          <tr class="now"><th>2026년 <small>(11.6 기준)</small></th><td>75곳</td><td>469.9</td><td>46,989,010,434</td></tr>
+        </tbody>
+        <tfoot><tr><th>누적 합계</th><td>220곳</td><td>2,081.1</td><td>208,114,264,796</td></tr></tfoot>
+      </table>
+    </div>
+    <p class="equip-cap reveal" style="margin-top:16px">※ 전자세금계산서 매출 공급가액 기준 (부가세 제외) · 누적 거래처 220곳은 중복 없이 센 거래처 수</p>
   </div>
 </section>
 
